@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HyB | Sacos de hilo de alta calidad</title>
+  <meta name="description" content="HyB fabrica sacos tejidos a partir de hilos, con materiales de alta calidad y resistencia superior.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#inicio" class="logo">Hy<span>B</span></a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto" class="btn btn-small">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <p class="eyebrow">Fabricación de sacos tejidos</p>
+        <h1>Sacos de hilo hechos para durar</h1>
+        <p class="lead">En HyB convertimos hilos de alta calidad en sacos resistentes, uniformes y listos para el trabajo pesado.</p>
+        <div class="actions">
+          <a href="#productos" class="btn">Ver productos</a>
+          <a href="#contacto" class="btn btn-outline">Solicitar cotización</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="nosotros">
+      <div class="container two-col">
+        <div>
+          <h2>Quiénes somos</h2>
+          <p>HyB es la marca comercial de <strong>Emerald Sheep</strong>, una empresa dedicada a la fabricación de sacos a partir de hilos seleccionados.</p>
+          <p>Cuidamos cada etapa, desde la elección de la fibra hasta el cosido final, para entregar un producto de calidad constante.</p>
+        </div>
+        <ul class="stats">
+          <li><strong>100%</strong><span>Control de calidad por lote</span></li>
+          <li><strong>Alta</strong><span>Resistencia a tracción y desgarro</span></li>
+          <li><strong>A medida</strong><span>Tamaños y gramajes personalizados</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section alt" id="productos">
+      <div class="container">
+        <h2>Nuestros productos</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Saco estándar</h3>
+            <p>Tejido denso de uso general para granos, harinas y productos secos.</p>
+          </article>
+          <article class="card">
+            <h3>Saco reforzado</h3>
+            <p>Doble costura y mayor gramaje para cargas pesadas y almacenamiento prolongado.</p>
+          </article>
+          <article class="card">
+            <h3>Saco personalizado</h3>
+            <p>Medidas, colores e impresión de marca según las necesidades de tu negocio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proceso">
+      <div class="container">
+        <h2>Cómo lo fabricamos</h2>
+        <ol class="steps">
+          <li><strong>Selección del hilo</strong> Elegimos fibras de alta calidad.</li>
+          <li><strong>Tejido</strong> Telares que garantizan una trama uniforme.</li>
+          <li><strong>Corte y cosido</strong> Costuras reforzadas en cada unidad.</li>
+          <li><strong>Inspección</strong> Revisión final antes del despacho.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section alt" id="contacto">
+      <div class="container narrow">
+        <h2>Contáctanos</h2>
+        <p>Cuéntanos qué necesitas y te enviaremos una cotización.</p>
+        <form class="form" id="contact-form">
+          <label>Nombre <input type="text" name="nombre" required></label>
+          <label>Correo <input type="email" name="correo" required></label>
+          <label>Mensaje <textarea name="mensaje" rows="4" required></textarea></label>
+          <button type="submit" class="btn">Enviar</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> HyB &middot; Emerald Sheep. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
