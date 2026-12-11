@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Saco reforzado">
+  <defs>
+    <pattern id="w" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#0f6b4f"/>
+      <path d="M0 3h12M0 9h12" stroke="#0a4a37" stroke-width="3"/>
+      <path d="M3 0v12M9 0v12" stroke="#13896a" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="#f7f4ec"/>
+  <ellipse cx="200" cy="360" rx="120" ry="14" fill="#000" opacity=".1"/>
+  <path d="M110 80h180l24 40v220a14 14 0 0 1-14 14H100a14 14 0 0 1-14-14V120z" fill="url(#w)" stroke="#0a4a37" stroke-width="3"/>
+  <path d="M110 80h180l24 40H86z" fill="#0a4a37"/>
+  <path d="M96 128h208M96 140h208" stroke="#f7f4ec" stroke-width="3" stroke-dasharray="8 5"/>
+  <path d="M100 330h200M100 318h200" stroke="#f7f4ec" stroke-width="3" stroke-dasharray="8 5"/>
+  <path d="M150 128v200M250 128v200" stroke="#f7f4ec" stroke-opacity=".6" stroke-width="3" stroke-dasharray="8 5"/>
+  <rect x="165" y="190" width="70" height="60" rx="8" fill="#fff" fill-opacity=".92"/>
+  <text x="200" y="232" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="34" font-weight="800" fill="#1d2521">Hy<tspan fill="#0f6b4f">B</tspan></text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" role="img" aria-label="HyB">
+  <rect width="240" height="80" fill="none"/>
+  <g transform="translate(8 10)">
+    <path d="M10 6h40l6 10v44a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V16z" fill="#0f6b4f"/>
+    <path d="M10 6h40l6 10H4z" fill="#0a4a37"/>
+    <path d="M14 28h32M14 38h32M14 48h32M22 20v44M32 20v44M42 20v44" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+  </g>
+  <text x="84" y="55" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" fill="#1d2521">Hy<tspan fill="#0f6b4f">B</tspan></text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Saco personalizado">
+  <defs>
+    <pattern id="w" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#f4efe2"/>
+      <path d="M0 3.5h14M0 10.5h14" stroke="#e3dbc4" stroke-width="3"/>
+      <path d="M3.5 0v14M10.5 0v14" stroke="#fffdf6" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="#e9f3ef"/>
+  <ellipse cx="200" cy="360" rx="120" ry="14" fill="#000" opacity=".1"/>
+  <path d="M110 80h180l24 40v220a14 14 0 0 1-14 14H100a14 14 0 0 1-14-14V120z" fill="url(#w)" stroke="#b9ae8f" stroke-width="3"/>
+  <path d="M110 80h180l24 40H86z" fill="#e3dbc4" stroke="#b9ae8f" stroke-width="3"/>
+  <circle cx="200" cy="215" r="62" fill="#0f6b4f"/>
+  <circle cx="200" cy="215" r="52" fill="none" stroke="#f7f4ec" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="200" y="226" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="28" font-weight="800" fill="#fff">Tu logo</text>
+  <path d="M120 310h160" stroke="#0f6b4f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M140 326h120" stroke="#0f6b4f" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+</svg>
