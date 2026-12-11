@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Hilos tejidos">
+  <defs>
+    <pattern id="weave" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#f7f4ec"/>
+      <rect x="0" y="4" width="40" height="12" rx="6" fill="#0f6b4f"/>
+      <rect x="0" y="24" width="40" height="12" rx="6" fill="#13896a"/>
+      <rect x="4" y="0" width="12" height="40" rx="6" fill="#0a4a37" fill-opacity=".85"/>
+      <rect x="24" y="0" width="12" height="40" rx="6" fill="#0f6b4f" fill-opacity=".85"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#f7f4ec" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#f7f4ec" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#weave)"/>
+  <rect width="1200" height="600" fill="url(#fade)"/>
+</svg>

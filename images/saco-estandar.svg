@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Saco estándar">
+  <defs>
+    <pattern id="w" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#d9c9a3"/>
+      <path d="M0 4h16M0 12h16" stroke="#c4b180" stroke-width="3"/>
+      <path d="M4 0v16M12 0v16" stroke="#e8dcbc" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="#f7f4ec"/>
+  <ellipse cx="200" cy="360" rx="120" ry="14" fill="#000" opacity=".1"/>
+  <path d="M110 80h180l24 40v220a14 14 0 0 1-14 14H100a14 14 0 0 1-14-14V120z" fill="url(#w)" stroke="#a8946a" stroke-width="3"/>
+  <path d="M110 80h180l24 40H86z" fill="#c4b180" stroke="#a8946a" stroke-width="3"/>
+  <path d="M96 128h208" stroke="#0f6b4f" stroke-width="5" stroke-dasharray="10 6"/>
+  <rect x="140" y="200" width="120" height="70" rx="8" fill="#fff" fill-opacity=".9"/>
+  <text x="200" y="248" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="44" font-weight="800" fill="#1d2521">Hy<tspan fill="#0f6b4f">B</tspan></text>
+</svg>
