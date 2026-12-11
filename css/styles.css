@@ -34,8 +34,8 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
   backdrop-filter: blur(6px);
 }
 .nav { display: flex; align-items: center; justify-content: space-between; padding: .8rem 0; }
-.logo { font-size: 1.7rem; font-weight: 800; color: var(--ink); text-decoration: none; letter-spacing: .02em; }
-.logo span { color: var(--green); }
+.logo { display: inline-flex; line-height: 0; }
+.logo img { height: 44px; width: auto; }
 .menu { display: flex; align-items: center; gap: 1.5rem; }
 .menu a { color: var(--ink); text-decoration: none; font-weight: 500; }
 .menu a:hover { color: var(--green); }
@@ -58,10 +58,10 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
 .hero {
   padding: clamp(4rem, 12vw, 8rem) 0;
   background:
-    repeating-linear-gradient(45deg, rgba(15,107,79,.05) 0 2px, transparent 2px 14px),
-    repeating-linear-gradient(-45deg, rgba(15,107,79,.05) 0 2px, transparent 2px 14px),
-    var(--cream);
+    linear-gradient(90deg, var(--cream) 0%, rgba(247,244,236,.92) 45%, rgba(247,244,236,.55) 100%),
+    var(--cream) url("../images/hero-hilos.svg") center / cover no-repeat;
 }
+.hero .lead { color: var(--ink); }
 .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; font-weight: 700; color: var(--green); margin: 0 0 1rem; }
 .lead { max-width: 560px; font-size: 1.15rem; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
@@ -78,6 +78,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
 
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
 .card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1.5rem; }
+.card img { display: block; width: 100%; height: auto; border-radius: 6px; margin-bottom: 1rem; }
 .card h3 { color: var(--green); }
 .card p { margin: 0; color: var(--muted); }
 
